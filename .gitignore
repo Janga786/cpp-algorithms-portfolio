@@ -6,7 +6,7 @@ a.out
 *.exe
 *.dSYM/
 
-# CMake (in case anyone adds it later)
+# CMake
 build/
 CMakeFiles/
 CMakeCache.txt
